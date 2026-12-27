@@ -45,13 +45,12 @@ I built a simple, free daily data pipeline from a Shopify dev store to Google Bi
 
 ## AI Tools Used
 
-I used **Google Antigravity (Gemini)** as a tutor and coding helper:
-- Planning the simple folder layout and daily run schedule.
-- Guiding me step by step through Shopify Dev Dashboard, Google Cloud BigQuery Sandbox, Looker Studio styling, and GitHub Desktop.
-- Helping write simple, commented Python scripts and BigQuery SQL views, and helping fix errors (`403`, `429`, Sandbox limits, and Looker Studio field types like `total_paid_orders` being read as a date).
-- Reviewing my dashboard PDFs and catching small mistakes (like the wrong chart title on Page 2 and city sort order on Page 3).
+I used **Google Antigravity (Gemini)** as a coding assistant alongside my own hands-on setup, runs, and dashboard building:
+- Helped draft and simplify the Python scripts and BigQuery SQL views when I wanted cleaner, easier-to-read code.
+- Helped debug errors and roadblocks when they came up (`403` Protected Customer Data, `429` rate limits, BigQuery Sandbox `MERGE` limits, `created_at` vs `processed_at`, and `.gitignore` hiding run logs).
+- Answered quick questions while I built the 3-page Looker Studio dashboard (like field types and chart sorting).
 
-All passwords and keys stayed strictly on my laptop inside `.env` and `credentials/`. Every script, daily run, and dashboard number was run and checked by me.
+I handled the Shopify store and app setup, Google Cloud/BigQuery setup, local environment on `D:`, all pipeline runs, Looker Studio dashboard design, and GitHub publishing myself. All keys stayed locally inside `.env` and `credentials/`.
 
 ---
 
