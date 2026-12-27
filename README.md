@@ -64,8 +64,11 @@ Full run history is tracked in [`evidence/run_summary.csv`](evidence/run_summary
 
 ## Dashboard
 
-- **Link / Files:** *(Add Looker Studio live link or Power BI PBIP + PDF path here)*
-- Covers: **Revenue over time**, **AOV**, **Top products**, **New vs returning customers**, and **Repeat-purchase rate**.
+- **Live Looker Studio Dashboard:** https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1
+- **3 Pages:**
+  1. **Executive Overview** — Total Revenue, Paid Orders, AOV, Repeat-Purchase Rate, 44-day Revenue & AOV Trends, Top 10 Products, New vs Returning Customers
+  2. **Products & Categories** — Interactive category filter, Revenue by Category & Brand/Vendor, Volume vs Revenue scatter, Full 30-product table
+  3. **Customers & Data Quality Monitor** — Customer segments, Revenue by Indian City, Order payment status (`paid` / `pending` / `refunded`), Live API vs Playwright Price Reconciliation (**30/30 MATCH**), Top Customers Leaderboard
 
 ---
 

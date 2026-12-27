@@ -3,8 +3,8 @@
 **Author:** Shubham Patil  
 **Submission Date:** *(Update before sending — deadline: Sunday, 3 January 2027)*  
 **Total Time Spent:** *(Update final estimate, e.g., ~8–10 hours spread across 4 days)*  
-**Repository:** *(Paste public GitHub URL)*  
-**Dashboard:** *(Paste Looker Studio link or note PBIP + PDF location)*
+**Repository:** https://github.com/shubhampatil75/01_Bedrock_Shopify_Data_Pipeline  
+**Dashboard:** https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1
 
 ---
 
