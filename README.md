@@ -99,7 +99,7 @@ Full run history is tracked in [`evidence/run_summary.csv`](evidence/run_summary
 │   └── run_summary.csv            # Consolidated multi-day audit log
 ├── dashboard/                     # Dashboard export / screenshots / PBIP files
 ├── docs/
-│   └── one_page_writeup.md        # Approach, blockers, AI usage, hours spent
+│   └── Project_Summary_Shubham_Patil.md # Approach, blockers, AI usage, hours spent
 ├── .env.example                   # Safe template (no secrets)
 ├── .gitignore                     # Blocks .env, credentials/, .venv/, .playwright-browsers/
 └── requirements.txt
