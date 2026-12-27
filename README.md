@@ -1,6 +1,9 @@
 # 01 Bedrock - Shopify Data & Automation Pipeline
 
-An end-to-end, beginner-friendly e-commerce data pipeline built with **Python**, **Playwright**, **Google BigQuery Sandbox**, **SQL**, and **Looker Studio** (or Power BI).
+An end-to-end e-commerce data pipeline built with **Python**, **Playwright**, **Google BigQuery Sandbox**, **SQL**, and **Looker Studio**.
+
+**Live Dashboard:** [Open 3-Page Looker Studio Dashboard](https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1)  
+**Project Write-Up:** [Project_Summary_Shubham_Patil.md](docs/Project_Summary_Shubham_Patil.md)
 
 > **Submission Note:** All customer data in this project is **100% synthetic** (`@example.com` emails generated with `Faker`). No real personal data, API secrets, or service-account keys are stored in this repository.
 
@@ -36,16 +39,16 @@ flowchart LR
 
 ---
 
-## Day 1 Verified Metrics (2026-12-26)
+## Latest Metrics (Day 2 — 2026-12-27)
 
 | Metric | Value |
 |---|---|
-| Paid Orders | 104 *(of 150 total; pending & refunded excluded)* |
-| Total Paid Revenue | ₹2,26,426.00 |
-| Average Order Value (AOV) | ₹2,177.17 |
-| Buying Customers | 39 |
+| Paid Orders | 108 *(of 154 total; 24 pending & 22 refunded excluded)* |
+| Total Paid Revenue | ₹2,31,369.00 |
+| Average Order Value (AOV) | ₹2,142.31 |
+| Buying Customers | 41 |
 | Repeat Customers (2+ paid orders) | 23 |
-| Repeat-Purchase Rate | **58.97%** |
+| Repeat-Purchase Rate | **56.10%** |
 | API vs Playwright Price Match | **30 / 30 (100%)** |
 
 ---
@@ -64,8 +67,11 @@ Full run history is tracked in [`evidence/run_summary.csv`](evidence/run_summary
 
 ## Dashboard
 
-- **Link / Files:** *(Add Looker Studio live link or Power BI PBIP + PDF path here)*
-- Covers: **Revenue over time**, **AOV**, **Top products**, **New vs returning customers**, and **Repeat-purchase rate**.
+- **Live Looker Studio Dashboard:** https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1
+- **3 Pages:**
+  1. **Executive Overview** — Total Revenue, Paid Orders, AOV, Repeat-Purchase Rate, 44-day Revenue & AOV Trends, Top 10 Products, New vs Returning Customers
+  2. **Products & Categories** — Interactive category filter, Revenue by Category & Brand/Vendor, Volume vs Revenue scatter, Full 30-product table
+  3. **Customers & Data Quality Monitor** — Customer segments, Revenue by Indian City, Order payment status (`paid` / `pending` / `refunded`), Live API vs Playwright Price Reconciliation (**30/30 MATCH**), Top Customers Leaderboard
 
 ---
 
@@ -96,7 +102,7 @@ Full run history is tracked in [`evidence/run_summary.csv`](evidence/run_summary
 │   └── run_summary.csv            # Consolidated multi-day audit log
 ├── dashboard/                     # Dashboard export / screenshots / PBIP files
 ├── docs/
-│   └── one_page_writeup.md        # Approach, blockers, AI usage, hours spent
+│   └── Project_Summary_Shubham_Patil.md # Approach, blockers, AI usage, hours spent
 ├── .env.example                   # Safe template (no secrets)
 ├── .gitignore                     # Blocks .env, credentials/, .venv/, .playwright-browsers/
 └── requirements.txt
