@@ -1,0 +1,6 @@
+run_date,table_name,csv_rows,bq_total_rows,unique_pks,duplicate_pks,blank_pks,status
+2026-12-26,products,30,30,30,0,0,PASS
+2026-12-26,customers,60,60,60,0,0,PASS
+2026-12-26,orders,150,150,150,0,0,PASS
+2026-12-26,line_items,275,275,275,0,0,PASS
+2026-12-26,storefront_products,30,30,30,0,0,PASS

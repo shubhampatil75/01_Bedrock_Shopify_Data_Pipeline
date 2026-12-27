@@ -1,0 +1,31 @@
+# Secrets & local credentials (NEVER commit these!)
+.env
+.env.local
+credentials/
+*.pem
+*service-account*.json
+*bigquery-key*.json
+
+# Local Python environment & Playwright browser cache
+.venv/
+venv/
+.playwright-browsers/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local notes & saved browser webpage drafts (keep repo clean)
+Bedrock assignment.txt
+Bedrock - Shopify Analytics Dashboard.html
+Bedrock - Shopify Analytics Dashboard_files/
+
+# Future Stage-2 big-data synthetic benchmark files (keep repo under GitHub limits)
+scale_benchmark/raw_data/
+*.parquet.tmp
