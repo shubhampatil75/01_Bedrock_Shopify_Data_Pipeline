@@ -1,4 +1,4 @@
-# One-Page Write-Up — Data & Automation Intern Assignment (01 Bedrock)
+# One-Page Write-Up - Data & Automation Intern Assignment (01 Bedrock)
 
 **Author:** Shubham Patil  
 **Submission Date:** *(Update before sending — deadline: Sunday, 3 January 2027)*  
