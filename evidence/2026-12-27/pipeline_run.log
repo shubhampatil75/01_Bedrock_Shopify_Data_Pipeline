@@ -1,0 +1,47 @@
+=================================================================
+DAILY PIPELINE RUN | Date: 2026-12-27 | Started: 2026-12-27 00:49:25
+=================================================================
+
+=== API Extraction (2026-12-27) ===
+  [OK] products    :   30 rows -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\api\products.csv
+  [OK] customers   :   60 rows -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\api\customers.csv
+  [OK] orders      :  154 rows -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\api\orders.csv
+  [OK] line_items  :  280 rows -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\api\line_items.csv
+
+=== Non-API Playwright Scrape (2026-12-27) ===
+  Opening https://bedrock-shubham-demo.myshopify.com ...
+  Entering storefront password from .env...
+  Reading page 1: https://bedrock-shubham-demo.myshopify.com/collections/all?page=1
+  [OK] Screenshot saved -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\non_api\storefront_proof.png
+    Found 24 product cards (24 new)
+  Reading page 2: https://bedrock-shubham-demo.myshopify.com/collections/all?page=2
+    Found 30 product cards (6 new)
+  Reading page 3: https://bedrock-shubham-demo.myshopify.com/collections/all?page=3
+    Found 8 product cards (0 new)
+  [OK] storefront_products: 30 rows -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\non_api\storefront_products.csv
+
+=== BigQuery Load (2026-12-27) ===
+  Project : bedrock-shopify-pipeline
+  Dataset : shopify_data
+  [OK] products             | CSV:   30 | New:   0 | Updated:   0 | Skipped:  30 | BQ Total:   30 | Dupes: 0
+  [OK] customers            | CSV:   60 | New:   0 | Updated:   4 | Skipped:  56 | BQ Total:   60 | Dupes: 0
+  [OK] orders               | CSV:  154 | New:   4 | Updated:   1 | Skipped: 149 | BQ Total:  154 | Dupes: 0
+  [OK] line_items           | CSV:  280 | New:   5 | Updated:   1 | Skipped: 274 | BQ Total:  280 | Dupes: 0
+  [OK] storefront_products  | CSV:   30 | New:   0 | Updated:   0 | Skipped:  30 | BQ Total:   30 | Dupes: 0
+
+  [OK] Updated multi-day log -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\run_summary.csv
+
+=== Data Quality Checks (2026-12-27) ===
+  [PASS] products             | BQ Rows:   30 | CSV Rows:   30 | Dupes: 0 | Blank PKs: 0
+  [PASS] customers            | BQ Rows:   60 | CSV Rows:   60 | Dupes: 0 | Blank PKs: 0
+  [PASS] orders               | BQ Rows:  154 | CSV Rows:  154 | Dupes: 0 | Blank PKs: 0
+  [PASS] line_items           | BQ Rows:  280 | CSV Rows:  280 | Dupes: 0 | Blank PKs: 0
+  [PASS] storefront_products  | BQ Rows:   30 | CSV Rows:   30 | Dupes: 0 | Blank PKs: 0
+  [OK] DQ report saved -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\dq_checks.csv
+  ALL DATA QUALITY CHECKS PASSED!
+
+=================================================================
+RUN FINISHED | Status: PASS | Ended: 2026-12-27 00:50:48
+Log saved -> D:\Imarticus Learning- PGA 45\GitHub Projects\01_Bedrock_Shopify_Data_Pipeline\evidence\2026-12-27\pipeline_run.log
+=================================================================
+

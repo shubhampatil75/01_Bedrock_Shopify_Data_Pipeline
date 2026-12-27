@@ -16,6 +16,7 @@ __pycache__/
 
 # Temporary & OS files
 *.log
+!evidence/**/*.log
 .DS_Store
 Thumbs.db
 .vscode/
