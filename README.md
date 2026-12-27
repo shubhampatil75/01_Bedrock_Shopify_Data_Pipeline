@@ -1,4 +1,4 @@
-# 01 Bedrock — Shopify Data & Automation Pipeline
+# 01 Bedrock - Shopify Data & Automation Pipeline
 
 An end-to-end e-commerce data pipeline built with **Python**, **Playwright**, **Google BigQuery Sandbox**, **SQL**, and **Looker Studio**.
 
