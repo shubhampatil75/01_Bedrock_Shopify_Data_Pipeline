@@ -1,4 +1,4 @@
-# Project Summary — 01 Bedrock Data & Automation Assignment
+# Project Summary - 01 Bedrock Data & Automation Assignment
 
 **Name:** Shubham Patil  
 **Date:** 29 December 2026  
