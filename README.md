@@ -34,21 +34,21 @@ flowchart LR
 - **Non-API Daily Download (`src/extract_non_api.py`)**: Uses headless **Playwright (Chromium)** to unlock the dev store password page, paginate through `/collections/all`, scrape all 30 storefront products & prices, and capture a screenshot proof (`storefront_proof.png`).
 - **Sandbox-Safe BigQuery Upsert (`src/load_bigquery.py`)**: Because free BigQuery Sandbox blocks SQL `MERGE`/`UPDATE`/`DELETE`, this loader computes an MD5 `row_hash` per row, compares against the existing BigQuery table to classify each row as **New**, **Updated**, or **Skipped**, and writes the deduplicated result via a free `WRITE_TRUNCATE` load job.
 - **Automated Data Quality Checks (`src/data_quality.py`)**: Queries BigQuery directly to verify `duplicate_pks = 0`, `blank_pks = 0`, and `bq_total_rows >= csv_rows`.
-- **Cross-Source Reconciliation**: `v_storefront_vs_api_check` compares Admin API prices against Playwright scraped prices (**30/30 exact matches** on Day 1).
+- **Cross-Source Reconciliation**: `v_storefront_vs_api_check` compares Admin API prices against Playwright scraped prices (**30/30 exact matches** across all 4 days).
 - **One-Command Daily Runner (`src/run_daily.py`)**: Runs API extract → Playwright scrape → BigQuery load → DQ checks and saves a full log in `evidence/YYYY-MM-DD/pipeline_run.log`.
 
 ---
 
-## Latest Metrics (Day 2 — 2026-12-27)
+## Latest Metrics (Day 4 — 2026-12-29)
 
 | Metric | Value |
 |---|---|
-| Paid Orders | 108 *(of 154 total; 24 pending & 22 refunded excluded)* |
-| Total Paid Revenue | ₹2,31,369.00 |
-| Average Order Value (AOV) | ₹2,142.31 |
-| Buying Customers | 41 |
-| Repeat Customers (2+ paid orders) | 23 |
-| Repeat-Purchase Rate | **56.10%** |
+| Paid Orders | 120 *(of 166 total; 24 pending & 22 refunded excluded)* |
+| Total Paid Revenue | ₹2,71,893.00 |
+| Average Order Value (AOV) | ₹2,265.77 |
+| Buying Customers | 45 |
+| Repeat Customers (2+ paid orders) | 25 |
+| Repeat-Purchase Rate | **55.56%** |
 | API vs Playwright Price Match | **30 / 30 (100%)** |
 
 ---
@@ -59,9 +59,11 @@ Full run history is tracked in [`evidence/run_summary.csv`](evidence/run_summary
 
 | Run Date | Orders CSV | New | Updated | Skipped | BQ Total | Dupes | Status |
 |---|---|---|---|---|---|---|---|
-| `2026-12-26` | 150 | 150 | 0 | 0 | 150 | 0 | PASS |
-| `2026-12-27` | 154 | 4 | 1 | 149 | 154 | 0 | PASS |
-| `2026-12-28` | *(pending Day 3 run)* | — | — | — | — | — | — |
+| `2026-12-26` *(Day 1)* | 150 | 150 | 0 | 0 | 150 | 0 | PASS |
+| `2026-12-27` *(Day 2)* | 154 | 4 | 1 | 149 | 154 | 0 | PASS |
+| `2026-12-28` *(Day 3)* | 158 | 4 | 1 | 153 | 158 | 0 | PASS |
+| `2026-12-29` *(Day 4, run 1)* | 162 | 4 | 1 | 157 | 162 | 0 | PASS |
+| `2026-12-29` *(Day 4, run 2)* | 166 | 4 | 1 | 161 | 166 | 0 | PASS |
 
 ---
 
@@ -69,8 +71,8 @@ Full run history is tracked in [`evidence/run_summary.csv`](evidence/run_summary
 
 - **Live Looker Studio Dashboard:** https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1
 - **3 Pages:**
-  1. **Executive Overview** — Total Revenue, Paid Orders, AOV, Repeat-Purchase Rate, 44-day Revenue & AOV Trends, Top 10 Products, New vs Returning Customers
-  2. **Products & Categories** — Interactive category filter, Revenue by Category & Brand/Vendor, Volume vs Revenue scatter, Full 30-product table
+  1. **Executive Overview** — Total Revenue, Paid Orders, AOV, Repeat-Purchase Rate, 44-day Revenue & AOV Trends, Top 10 Products, New vs Returning Customers (Revenue default with optional `total_orders` toggle)
+  2. **Products & Categories** — Interactive category filter, Revenue by Category & Brand/Vendor, Volume vs Revenue bubble chart (sized by `avg_unit_price`, colored by `category`), Full 30-product table
   3. **Customers & Data Quality Monitor** — Customer segments, Revenue by Indian City, Order payment status (`paid` / `pending` / `refunded`), Live API vs Playwright Price Reconciliation (**30/30 MATCH**), Top Customers Leaderboard
 
 ---

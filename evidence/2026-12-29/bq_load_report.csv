@@ -1,0 +1,6 @@
+run_date,timestamp_utc,table_name,csv_rows,new_rows,updated_rows,skipped_rows,bq_total_rows,duplicate_pks
+2026-12-29,2026-12-28 20:44:10,products,30,0,0,30,30,0
+2026-12-29,2026-12-28 20:44:16,customers,60,0,4,56,60,0
+2026-12-29,2026-12-28 20:44:22,orders,166,4,1,161,166,0
+2026-12-29,2026-12-28 20:44:28,line_items,295,6,1,288,295,0
+2026-12-29,2026-12-28 20:44:33,storefront_products,30,0,0,30,30,0
