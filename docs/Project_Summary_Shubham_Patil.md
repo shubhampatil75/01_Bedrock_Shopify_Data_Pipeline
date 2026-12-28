@@ -1,7 +1,7 @@
-# Project Summary — 01 Bedrock Data & Automation Assignment
+# Project Summary - 01 Bedrock Data & Automation Assignment
 
 **Name:** Shubham Patil  
-**Date:** *(Update on submission day — deadline: Sunday, 3 January 2027)*  
+**Date:** *(Update on submission day - deadline: Sunday, 3 January 2027)*  
 **Time Spent:** *(Update your final hours, e.g., ~9–10 hours over 4 days)*  
 **GitHub Repo:** https://github.com/shubhampatil75/01_Bedrock_Shopify_Data_Pipeline  
 **Dashboard:** https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1
