@@ -1,7 +1,7 @@
 # Project Summary - 01 Bedrock Data & Automation Assignment
 
 **Name:** Shubham Patil  
-**Date:** *(Update on submission day - deadline: Sunday, 3 January 2027)*  
+**Date:** 29 December 2026  
 **Time Spent:** *(Update your final hours, e.g., ~9–10 hours over 4 days)*  
 **GitHub Repo:** https://github.com/shubhampatil75/01_Bedrock_Shopify_Data_Pipeline  
 **Dashboard:** https://datastudio.google.com/reporting/b549c234-8eb5-414b-8ba3-768c04e689e1
@@ -29,6 +29,8 @@ I built a simple, free daily data pipeline from a Shopify dev store to Google Bi
 
 4. **SQL Modeling & Dashboard**
    I wrote 3 SQL files (`sql/01_clean_views.sql`, `sql/02_star_schema.sql`, `sql/03_kpi_marts.sql`) to clean dates and numbers, label paid orders as **New** or **Returning**, compare API prices against scraped prices (**30/30 match**), and build summary views for my 3-page Looker Studio dashboard (Executive Overview, Products & Categories, and Customers & Data Quality Monitor).
+
+   **Final Snapshot (4 consecutive days, 26–29 Dec 2026):** 30 products, 60 synthetic customers, 166 orders (120 paid, 24 pending, 22 refunded), 295 line items, ₹2,71,893 paid revenue, ₹2,265.77 AOV, 55.56% repeat-purchase rate (25 of 45 buying customers), **0 duplicate primary keys**, and **30/30** exact price matches between API and Playwright.
 
 ---
 
